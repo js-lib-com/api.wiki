@@ -1,0 +1,1 @@
+Google Guice based API for `jakarta.inject` implementations.
