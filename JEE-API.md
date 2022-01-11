@@ -1,0 +1,1 @@
+Reduced version of the JEE API, both Jakarta EE and legacy Java2 EE.
